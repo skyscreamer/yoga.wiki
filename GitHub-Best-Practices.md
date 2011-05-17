@@ -8,7 +8,7 @@ Go to the project home ([[http://github.com/skyscreamer/yoga]]) and click on the
 [[http://help.github.com/images/bootcamp/bootcamp_3_fork.jpg]]
 
 ## C. Clone the fork locally
-    % git clone git@github.com:_username_/yoga.git
+    % git clone git@github.com:<username>/yoga.git
 
 ## D. Add your contributions
 It is a git best practice to develop each new feature or bug fix in a new branch, and we strongly recommend you do the same with descriptive branch names.  It's trivial to create branches and switch between them.  Using them will make it simple for you to pause one task list item and begin another.  It also simplifies our process of tracking contributions to the main code base.  Submitting pull requests for the same branch over and again can sometimes lead to unexpected results, so the basic process should be:
@@ -53,7 +53,7 @@ If you cloned from another source than your fork, you can create a remote to you
 
 ### 6. Submit a pull request
 
-Go to your fork on the web site (e.g. http://github.com/_username_/yoga), and click on the "Pull Request" button on the top.  Under the base branch you should see **skyscreamer/yoga @ master** and under the head branch **_username_/yoga @ master**.  Replace "master" in the head branch with the name of your new branch (e.g. my_descriptive_branch_name).  Press enter, and click the "Update Commit Range" at the bottom.
+Go to your fork on the web site (e.g. http://github.com/<username>/yoga), and click on the "Pull Request" button on the top.  Under the base branch you should see **skyscreamer/yoga @ master** and under the head branch **<username>/yoga @ master**.  Replace "master" in the head branch with the name of your new branch (e.g. my_descriptive_branch_name).  Press enter, and click the "Update Commit Range" at the bottom.
 
 You should then be able to add a descriptive comment about what is in this merge, and submit the pull request.  A project admin can then apply the merge to the primary code repository.
 
