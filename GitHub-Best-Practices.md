@@ -24,10 +24,13 @@ Write some code!
 
 ### 3. Stage and commit your changes
 Git requires files be staged before committing.  You can add the files manually:
+
     % git add <file>
+
 Or add the **-a** tag when you commit.
 
 When you commit, just do the following:
+
     % git commit
 
 This will commit your changes to your local copy of the repository (which is _distinct_ from your fork on github).
