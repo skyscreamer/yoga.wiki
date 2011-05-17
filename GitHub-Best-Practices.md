@@ -20,7 +20,9 @@ It is a git best practice to develop each new feature or bug fix in a new branch
 You'll immediately be in the new branch.  Remember this isn't Subversion or CVS, so the branch checkout doesn't create a new directory, it changes the state of your working directory, adding/removing files as necessary to update the state.
 
 ### 2. Implement your changes
-Write some code!
+If you are using an IDE, now is when you'll want to refresh (Eclipse) or Git->Synchronize (IntelliJ) to make sure your editor is in sync with the git repo on your filesystem.
+
+Now, write some code!
 
 ### 3. Stage and commit your changes
 Git requires files be staged before committing.  You can add the files manually:
