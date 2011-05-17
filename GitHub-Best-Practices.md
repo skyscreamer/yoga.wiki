@@ -13,13 +13,6 @@ Go to the project home ([[http://github.com/skyscreamer/yoga]]) and click on the
 ## D. Add your contributions
 It is a git best practice to develop each new feature or bug fix in a new branch, and we strongly recommend you do the same with descriptive branch names.  It's trivial to create branches and switch between them.  Using them will make it simple for you to pause one task list item and begin another.  It also simplifies our process of tracking contributions to the main code base.  Submitting pull requests for the same branch over and again can sometimes lead to unexpected results, so the basic process should be:
 
-1 Checkout a new branch
-2 Implement your changes
-3 Stage and commit your changes
-4 If necessary, merge from the primary code base
-5 Push your changes to your github fork
-6 Submit a pull request
-
 ### 1. Checkout a new branch
     % cd yoga
     % git checkout -b my_descriptive_branch_name
