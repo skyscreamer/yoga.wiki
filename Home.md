@@ -1,10 +1,10 @@
-Welcome to the yoga wiki!  (yiki?)
+Welcome to the fledgling Yoga wiki!
 
-Why use Yoga?
+## Why use Yoga?
 
 * [[The-Benefit-of-Yoga-Selectors]]
 * [[The-Benefit-of-HATEOAS]]
 
-Contributors' resources:
+## Contributors' resources:
 
 * [[GitHub-Best-Practices]]
