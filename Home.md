@@ -5,5 +5,6 @@ Why use Yoga?
 * [[The-Benefit-of-Yoga-Selectors]]
 * [[The-Benefit-of-HATEOAS]]
 
-Here's a good place to get started:
-[[GitHub-Best-Practices]]
+Contributors' resources:
+
+* [[GitHub-Best-Practices]]
