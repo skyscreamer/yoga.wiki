@@ -1,5 +1,10 @@
 # The Benefit of Yoga Selectors
 
+Yoga selectors allow you to:
+
+1. Perform simple relational queries
+2. Make "expensive" data optional
+
 ## Perform simple relational queries
 
 _The yoga selector allows you to compound multiple queries into a single call._
