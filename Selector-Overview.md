@@ -60,8 +60,8 @@ Grabbing the nested children of an object (e.g. a user's favorite artists) is on
 
 Let's say we have an application whose main selling point is real-time album recommendations for users based on constantly changing underlying data.  We could add a field called _recommendedAlbum_ (which performs some sort of expensive real-time Bayesian probability analysis across a lot of data to get this information).  After implementing this new field we realize the following:
 
-a. This field multiplies the overhead of grabbing the user entity by 50x
-b. This field is only needed in 2% of all client requests
+1. This field multiplies the overhead of grabbing the user entity by 50x
+2. This field is only needed in 2% of all client requests
 
 The selector framework allows you to make this field optional, which means it has to be explicitly requested by the client for it to be returned.  For example:
 
@@ -69,5 +69,5 @@ The selector framework allows you to make this field optional, which means it ha
 
 A standard request without the selector would not return the album.
 
-Based on the data above, this would reduce the overhead of calls for the user object by about 96%.  ((50 - (50 x 0.02 + 1 x 0.98)) / 50)
+Based on the data above, this reduces the overhead of calls for the user object by about 96%.  ((50 - (50 x 0.02 + 1 x 0.98)) / 50)
 
