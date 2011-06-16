@@ -1,4 +1,6 @@
-# Selectors query across nested relationships
+# Selectors Overview
+
+## Perform simple relational queries
 
 **The yoga selector allows you to compound multiple queries into a single call.**
 
@@ -42,7 +44,7 @@ Or:
 
     GET /user/1.json?selector=:(friends:(favoriteArtists:(albums:(songs))))
 
-## Why not create a custom query?
+### Why not create a custom query?
 
 That is the standard approach for this sort of problem if (like in this example), the overhead for doing standard entity navigation is onerous.
 
@@ -54,7 +56,7 @@ We discovered a few problems with this approach in practice:
 
 The yoga approach gives client developers maximum flexibility and independence when developing.  Using standard HATEOAS navigation, a developer can inspect the relationships in an object tree and use that information to devise selectors that fit their requirements.  There is no dependency on server development once yoga is wired up.
 
-# Selectors allow you to make "expensive" data optional
+## Make expensive data optional
 
 Grabbing the nested children of an object (e.g. a user's favorite artists) is one example of an expensive query, since it typically requires a nested query for a related set of data (from a database or cache).  Selectors can also be used to better handle individual _fields_ that are expensive.
 
