@@ -1,4 +1,4 @@
-# Selectors Overview
+# The Benefit of Yoga Selectors
 
 ## Perform simple relational queries
 
