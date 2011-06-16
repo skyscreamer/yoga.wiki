@@ -1,3 +1,5 @@
+# Selectors query across nested relationships
+
 **The yoga selector allows you to compound multiple queries into a single call.**
 
 For instance, let's look at the basic data model in the yoga demo, which represents a simple music-based social network application:
@@ -51,3 +53,21 @@ We discovered a few problems with this approach in practice:
 3. **Backwards compatibility:**  If there are multiple versions of the client out there, you will have to support all the different custom calls that have been developed.  You can't simply change the fields for a call if an older version is relying on them, you have to create a new method with a new name.
 
 The yoga approach gives client developers maximum flexibility and independence when developing.  Using standard HATEOAS navigation, a developer can inspect the relationships in an object tree and use that information to devise selectors that fit their requirements.  There is no dependency on server development once yoga is wired up.
+
+# Selectors allow you to make "expensive" data optional
+
+Grabbing the nested children of an object (e.g. a user's favorite artists) is one example of an expensive query, since it typically requires a nested query for a related set of data (from a database or cache).  Selectors can also be used to better handle individual _fields_ that are expensive.
+
+Let's say we have an application whose main selling point is real-time album recommendations for users based on constantly changing underlying data.  We could add a field called _recommendedAlbum_ (which performs some sort of expensive real-time Bayesian probability analysis across a lot of data to get this information).  After implementing this new field we realize the following:
+
+a. This field multiplies the overhead of grabbing the user entity by 50x
+b. This field is only needed in 2% of all client requests
+
+The selector framework allows you to make this field optional, which means it has to be explicitly requested by the client for it to be returned.  For example:
+
+    GET /user/1.json?selector=:(recommendedAlbum)
+
+A standard request without the selector would not return the album.
+
+Based on the data above, this would reduce the overhead of calls for the user object by about 96%.  ((50 - (50 x 0.02 + 1 x 0.98)) / 50)
+
