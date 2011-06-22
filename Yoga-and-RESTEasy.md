@@ -3,12 +3,12 @@ Yoga integrates with RESTEasy to leverage RESTEasy's POJO -> URI conversion capa
 You can get some data that looks sort of like:
 
 `{
-    id: 1
-    title: "Neighborhood #1 (Tunnels)"
+    id: 1,
+    title: "Neighborhood #1 (Tunnels)",
     artist: {
-        name: "Arcade Fire"
+        name: "Arcade Fire",
         href: "/artist/1.json"
-    }
+    },
     href: "/song/1.json"
 }`
 
