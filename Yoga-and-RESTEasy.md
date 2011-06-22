@@ -1,5 +1,17 @@
 Yoga integrates with RESTEasy to leverage RESTEasy's POJO -> URI conversion capabilities.
 
+You can get some data that looks sort of like:
+
+`{
+    id: 1
+    title: "Neighborhood #1 (Tunnels)"
+    artist: {
+        name: "Arcade Fire"
+        href: "/artist/1.json"
+    }
+    href: "/song/1.json"
+}`
+
 ## Quick Start
 1. [Download Yoga](https://github.com/skyscreamer/yoga/archives/master) 
 2. cd yoga-demos/yoga-demo-resteasy
