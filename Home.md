@@ -4,6 +4,7 @@ Welcome to the fledgling Yoga wiki!
 * [[Yoga-Definition]]
 * [[Yoga-Architecture]]
 * [[Quick-start]]
+* [[Roadmap]]
 
 ## Why use Yoga?
 
