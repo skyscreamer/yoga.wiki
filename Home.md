@@ -3,6 +3,7 @@ Welcome to the fledgling Yoga wiki!
 ## What is Yoga?
 * [[Yoga-Definition]]
 * [[Yoga-Architecture]]
+* [[Yoga-Selectors]]
 * [[Quick-start]]
 * [[Roadmap]]
 
