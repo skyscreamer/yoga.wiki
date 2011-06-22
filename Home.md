@@ -1,10 +1,13 @@
 Welcome to the fledgling Yoga wiki!
 
+## What is Yoga?
+* [[Yoga-Definition]]
+* [[Yoga-Architecture]]
+* [[Quick-start]]
+
 ## Why use Yoga?
 
 * [[The-Benefit-of-Yoga-Selectors]]
-* [[Yoga-Architecture]]
-* [[Quick-start]]
 * [[Extending-Yoga]]
 * [[Yoga-and-HATEOAS]]
 
