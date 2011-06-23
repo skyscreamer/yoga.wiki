@@ -2,13 +2,14 @@ Inspired by [LinkedIn’s JavaOne presentation on building flexible REST interfa
 
 Here's the problem we’re trying to solve. I want to get the birthdays for everyone on my softball team from the league web site's nifty REST interface.  In REST, I would do something like this:
 
-GET /teams/4234.json
-{ name: "Artful Dodgers", location: "Brooklyn, NY", members: [ { id: 123, name: "Joe Torre", href: "/users/123.json" }, { id: 234, name "Jose Canseco", href: "/users/234.json" }, { id: 345, name: "Jackie Robinson", href: "/users/345.json" } ] }
+    GET /teams/4234.json
+    { name: "Artful Dodgers", location: "Brooklyn, NY", members: [ { id: 123, name: "Joe Torre", href: "/users/123.json" }, { id: 234, name "Jose Canseco", href: "/users/234.json" }, { id: 345, name: "Jackie Robinson", href: "/users/345.json" } ] }
 
 Then I perform a detailed get for each member:
-GET /users/123.json
-GET /users/234.json
-GET /users/345.json
+
+    GET /users/123.json
+    GET /users/234.json
+    GET /users/345.json
 
 Which would return the full data set for the user. The full data set may include some fields (we’ll call them expensive fields) which are not needed by all clients but require server computing resources to generate.
 
