@@ -2,13 +2,18 @@ Inspired by [LinkedIn’s JavaOne presentation on building flexible REST interfa
 
 Here's the problem we’re trying to solve. I want to get the birthdays for everyone on my softball team from the league web site's nifty REST interface.  In REST, I would do something like this:
 
+_Request:_
+
     GET /teams/4234.json
+
+_Response:_
+
     { name: "Artful Dodgers", location: "Brooklyn, NY", members: [
         { id: 123, name: "Joe Torre", href: "/users/123.json" },
         { id: 234, name "Jose Canseco", href: "/users/234.json" },
         { id: 345, name: "Jackie Robinson", href: "/users/345.json" } ] }
 
-Then I perform a detailed get for each member:
+Then I perform an individual request for each member:
 
     GET /users/123.json
     GET /users/234.json
@@ -18,7 +23,7 @@ Which would return the full data set for the user. The full data set may include
 
 Common data access approaches in REST APIs include:
 
-1. Make 11 calls, as described above. Expensive fields are always returned, even if not needed by the client. Usually awful performance for mobile clients on wireless connections.
+1. Make several calls, as described above. Expensive fields are always returned, even if not needed by the client. Usually awful performance for mobile clients on wireless connections.
 
 2. Return the kitchen sink with each call (a la Twitter, eg: http://apiwiki.twitter.com/w/page/22554714/Twitter-REST-API-Method:-GET-list-members). Expensive fields are always returned, even if not needed by the client. This approach does not scale, as the size and complexity of the response, and the server computing resources needed to handle the request, quickly balloon.
 
@@ -26,7 +31,12 @@ Common data access approaches in REST APIs include:
 
 We have decided to support a field selector approach where the URI’s look like this:
 
-    GET /teams/4234.json**?selector=:(members:(id,name,birthday)**
+_Request:_
+
+    GET /teams/4234.json?selector=:(members:(id,name,birthday)
+
+_Response:_
+
     { name: "Artful Dodgers", location: "Brooklyn, NY", members: [
         { id: 123, name: "Joe Torre", birthday: "01/02/34" },
         { id: 234, name "Jose Canseco", birthday: "02/03/45"},
