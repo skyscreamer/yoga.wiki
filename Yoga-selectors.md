@@ -25,7 +25,7 @@ Common data access approaches in REST APIs include:
 
 1. Make several calls, as described above. Expensive fields are always returned, even if not needed by the client. Usually awful performance for mobile clients on wireless connections.
 
-2. Return the kitchen sink with each call (a la Twitter, eg: http://apiwiki.twitter.com/w/page/22554714/Twitter-REST-API-Method:-GET-list-members). Expensive fields are always returned, even if not needed by the client. This approach does not scale, as the size and complexity of the response, and the server computing resources needed to handle the request, quickly balloon.
+2. Return the kitchen sink with each call (a la Twitter, eg: http://api.twitter.com/1/lists/members.xml?list_id=556201). Expensive fields are always returned, even if not needed by the client. This approach does not scale, as the size and complexity of the response, and the server computing resources needed to handle the request, quickly balloon.
 
 3. Severely restrict the functionality of the API to avoid any of these problems. A surprisingly common approach in public REST API’s.
 
