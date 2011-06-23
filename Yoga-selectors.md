@@ -1,4 +1,4 @@
-Inspired by [LinkedIn’s JavaOne presentation on building flexible REST interfaces](http://blog.linkedin.com/2009/07/08/brandon-duncan-java-one-building-consistent-restful-apis-in-a-high-performance-environment/), Yoga is a framework for supporting REST-like URI requests with field selectors.  This is based on half a year of R&D and discussions with people in the REST community.
+1. 1. Inspired by [LinkedIn’s JavaOne presentation on building flexible REST interfaces](http://blog.linkedin.com/2009/07/08/brandon-duncan-java-one-building-consistent-restful-apis-in-a-high-performance-environment/), Yoga is a framework for supporting REST-like URI requests with field selectors.  This is based on half a year of R&D and discussions with people in the REST community.
 
 Here's the problem we’re trying to solve. I want to get the birthdays for everyone on my softball team from the league web site's nifty REST interface.  In REST, I would do something like this:
 
@@ -18,11 +18,11 @@ Which would return the full data set for the user. The full data set may include
 
 Common data access approaches in REST APIs include:
 
-1) Make 11 calls, as described above. Expensive fields are always returned, even if not needed by the client. Usually awful performance for mobile clients on wireless connections.
+1. Make 11 calls, as described above. Expensive fields are always returned, even if not needed by the client. Usually awful performance for mobile clients on wireless connections.
 
-2) Return the kitchen sink with each call (a la Twitter, eg: http://apiwiki.twitter.com/w/page/22554714/Twitter-REST-API-Method:-GET-list-members). Expensive fields are always returned, even if not needed by the client. This approach does not scale, as the size and complexity of the response, and the server computing resources needed to handle the request, quickly balloon.
+2. Return the kitchen sink with each call (a la Twitter, eg: http://apiwiki.twitter.com/w/page/22554714/Twitter-REST-API-Method:-GET-list-members). Expensive fields are always returned, even if not needed by the client. This approach does not scale, as the size and complexity of the response, and the server computing resources needed to handle the request, quickly balloon.
 
-3) Severely restrict the functionality of the API to avoid any of these problems. A surprisingly common approach in public REST API’s.
+3. Severely restrict the functionality of the API to avoid any of these problems. A surprisingly common approach in public REST API’s.
 
 We have decided to support a field selector approach where the URI’s look like this:
 
