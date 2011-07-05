@@ -1,4 +1,4 @@
-# Welcome to Yoga
+# Welcome to Yoga!
 
 Yoga makes your existing MVC-based REST framework on Java (for now) **faster** and **more flexible**.
 
