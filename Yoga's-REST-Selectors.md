@@ -9,9 +9,7 @@ Yoga selectors allow you to:
 
 You can make any existing REST API built in Java (for now) significantly faster and more powerful.
 
-## Perform simple relational queries
-
-_Combine multiple queries into a single "relational" query_
+## Yoga combines multiple queries into a single "relational" query
 
 Let's look at the basic data model in the Yoga demo, which represents a simple music-based social network application, consisting of users, artists, albums, and songs:
 
