@@ -1,12 +1,13 @@
-Welcome to the fledgling Yoga wiki!
+# Welcome to Yoga
 
-# What is Yoga?
-Yoga is a framework that complements existing MVC based REST frameworks.  It lives between the Controller and the View.  Yoga transforms and enhances the results of a Controller call in a few ways:
+Yoga makes your existing MVC-based REST framework on Java (for now) **faster** and **more flexible**.
 
-1. [[Yoga-Selectors]] - select the set of information you want from the pojo graph.  That information can either be driven by server-side logic, or by client-side logic.
-2. [[Yoga-and-HATEAOS]] - using the RESTEasy implementation will allow you to have links between "resources."  Longer term, the plan is to have a full fledged REST API framework that will allow you to expose enough meta data/links to "surf the API" at runtime.
+It lives between the Controller and the View.  Yoga transforms and enhances the results of a Controller call in a few ways:
 
-## More 
+1. [[Yoga's-REST-Selectors]] - Select the information you want -- no more, no less -- at runtime.
+2. [[Yoga-and-HATEAOS]] - Using the RESTEasy implementation will allow you to have links between "resources."  Longer term, the plan is to have a full fledged REST API framework that will allow you to expose enough meta data/links to "surf the API" on a running server.  Call it truly self-documenting REST.
+
+## More
 * [[Yoga-Definition]]
 * [[Yoga-Architecture]]
 * [[Yoga-And-Spring]]
@@ -14,12 +15,7 @@ Yoga is a framework that complements existing MVC based REST frameworks.  It liv
 * [[Yoga-Selectors]]
 * [[Quick-start]]
 * [[Roadmap]]
-
-## Why use Yoga?
-
-* [[The-Benefit-of-Yoga-Selectors]]
 * [[Extending-Yoga]]
-* [[Yoga-and-HATEOAS]]
 
 ## Contributors' resources:
 
