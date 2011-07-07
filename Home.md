@@ -20,3 +20,7 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 ## Contributors' resources:
 
 * [[GitHub-Best-Practices]]
+
+## Vendor Love
+
+![Thanks to CloudBees for continuous integration!](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)
