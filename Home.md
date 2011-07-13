@@ -19,7 +19,7 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 
 ## News
 
-**6/28/2011** Version 1.0 released for early alpha developers
+**6/28/2011** Version 0.1.0 released for early alpha developers
 
 ## Contributors' resources:
 
