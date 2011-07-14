@@ -19,6 +19,8 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 
 ## News
 
+**6/22/2011** ["Yoga framework for REST-like partial resource access" by William Vambenepe](http://stage.vambenepe.com/archives/1787)
+
 **6/28/2011** Version 0.1.0 released for early alpha developers
 
 ## Contributors' resources:
