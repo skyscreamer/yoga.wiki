@@ -19,9 +19,9 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 
 ## News
 
-**6/22/2011** ["Yoga framework for REST-like partial resource access" by William Vambenepe](http://stage.vambenepe.com/archives/1787)
-
 **6/28/2011** Version 0.1.0 released for early alpha developers
+
+**6/22/2011** ["Yoga framework for REST-like partial resource access" by William Vambenepe](http://stage.vambenepe.com/archives/1787)
 
 ## Contributors' resources:
 
@@ -30,3 +30,7 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 ## Vendor Love
 
 ![Thanks to CloudBees for continuous integration!](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)
+
+## License
+
+This project is licensed under [http://www.apache.org/licenses/LICENSE-2.0.txt](Apache License 2.0).
