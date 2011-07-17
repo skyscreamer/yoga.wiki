@@ -53,7 +53,19 @@ In your general application context configuration, define a result traverser for
 
 Wire your entities.
 
-TODO
+Identify "default" fields you want to always be returned, and add Yoga's @Core annotation to their getters, as follows:
+
+    @Core
+    public long getId() {
+        return id;
+    }
+
+    @Core
+    public String getName() {
+        return name;
+    }
+
+All getters with this annotation will automatically be populated in the responses.  If you do not add an annotation the field will be optional and will appear if it is specified in the Yoga selector.
 
 ### 4. FieldPopulator
 
