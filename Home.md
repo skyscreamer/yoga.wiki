@@ -14,6 +14,7 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 * [[Yoga-And-RESTEasy]]
 * [[Yoga-Selectors]]
 * [[Quick-start]]
+* [[Tutorial]]
 * [[Roadmap]]
 * [[Extending-Yoga]]
 
