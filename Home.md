@@ -7,6 +7,10 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 1. [[REST-Selectors]] - Select the information you want -- no more, no less -- at runtime.
 2. [[Yoga-and-HATEAOS]] - Using the RESTEasy implementation will allow you to have links between "resources."  Longer term, the plan is to have a full fledged REST API framework that will allow you to expose enough meta data/links to "surf the API" on a running server.  Call it truly self-documenting REST.
 
+## Demo
+
+Want to play around with our demo version?  You can follow the directions on our [[Quick-start]] or take a look at the [Yoga Demo on Cloudfoundry](http://yoga-demo-springmvc.cloudfoundry.com/)
+
 ## More
 * [[Yoga-Definition]]
 * [[Yoga-Architecture]]
@@ -20,7 +24,11 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 
 ## News
 
-**6/28/2011** Version 0.1.0 released for early alpha developers
+**8/7/2011** Created demo site on Cloudfoundry: http://yoga-demo-springmvc.cloudfoundry.com/
+
+**7/26/2011** Version 0.2.0 release milestone defined.  Slated for August.
+
+**6/28/2011** Version 0.1.0 available for early alpha developers
 
 **6/22/2011** ["Yoga framework for REST-like partial resource access" by William Vambenepe](http://stage.vambenepe.com/archives/1787)
 
