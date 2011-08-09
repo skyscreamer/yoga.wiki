@@ -45,6 +45,6 @@ Choose to start either the Spring MVC or RESTEasy demo, and follow the direction
     [INFO] Started Jetty Server
     [INFO] Starting scanner at interval of 10 seconds.
 
-Once the demo is started, load demo here: [http://localhost:8080/](http://localhost:8080/)
+Once the demo is started, load the home page in your web browser: [http://localhost:8080/](http://localhost:8080/)
 
-Click around on some of the links to get an idea for how selectors can control the data returned.  Run the demo on the page to see the difference between Yoga and traditional REST navigation from a user perspective.
+Click around on some of the URLs to get an idea for how selectors control the data returned.  Run the demo race to see a simulation of Yoga versus traditional REST navigation from a user perspective.
