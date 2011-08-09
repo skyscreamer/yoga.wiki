@@ -1,10 +1,10 @@
 # Quick Start
 
-## The REALLY quick start
+## Option 1: The REALLY quick start
 
 We keep a copy of the Yoga demo (Spring MVC) running here: [http://yoga-demo-springmvc.cloudfoundry.com/](http://yoga-demo-springmvc.cloudfoundry.com/)
 
-## Download and run a Yoga server locally
+## Option 2: Download and run a Yoga server locally
 
 ### Download source code
 
