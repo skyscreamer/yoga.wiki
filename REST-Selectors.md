@@ -57,7 +57,7 @@ Or:
 
 1. **Faster**: In a typical system, more time is spent establishing each network connection and moving the data across the network than formulating the response on the server.  **Fewer requests == more speed.**  On mobile or slow connections, this acceleration only intensifies. 
 2. **Fewer sockets**: Each connection requires a dedicated socket from the server, which is a finite resource.  Climbing through the object graph one call at a time increases the total cost of serving the request.  **Fewer sockets == lower cost.**  If a user that has 10 friends, with 3 favorite artists, who have recorded 5 10-song albums, atomic RESTful entity retrievals, would require **1,500** requests.  How do you get around that?  Write custom code, or extend the API with Yoga -- which requires **one** request.
-3. **Simpler client code**:  One request with one response is much easier to navigate in your code than multiple nested requests.  You can see the javascript in our demo clients for example.  **Simpler code == Happier client developers.**
+3. **Simpler client code**:  One request with one response is much easier to navigate in your code than multiple nested requests.  It could use a little further prettying, but you can see in the code for [http://yoga-demo-springmvc.cloudfoundry.com/#demo](our demo) that the interaction piece of [https://github.com/skyscreamer/yoga/blob/master/yoga-demos/yoga-demo-springmvc/src/main/webapp/index.html#L18](the Yoga client code) is half as long as that of [https://github.com/skyscreamer/yoga/blob/master/yoga-demos/yoga-demo-springmvc/src/main/webapp/index.html#L18](the traditional approach).  **Simpler code == Happier client developers.**
 
 ### WHY NOT... create a custom query?
 
