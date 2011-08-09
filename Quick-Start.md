@@ -1,5 +1,7 @@
 # Quick Start
 
+## Download and run a Yoga server locally
+
 ### Download source code
 
     $ git clone git://github.com/skyscreamer/yoga.git yoga
@@ -47,6 +49,6 @@ Once the demo is started, load the home page in your web browser: [http://localh
 
 Click around on some of the URLs to get an idea for how selectors control the data returned.  Run the demo race to see a simulation of Yoga versus traditional REST navigation from a user perspective.
 
-### Feeling lazy?
+## The REALLY quick start
 
 We keep a copy of the Yoga demo (Spring MVC) running here: [http://yoga-demo-springmvc.cloudfoundry.com/](http://yoga-demo-springmvc.cloudfoundry.com/)
