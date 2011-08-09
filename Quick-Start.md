@@ -23,11 +23,7 @@
     [INFO] Final Memory: 15M/81M
     [INFO] ------------------------------------------------------------------------
 
-### Run Demo
-
-Choose to start either the Spring MVC or RESTEasy demo, and follow the direction below:
-
-#### Spring MVC
+### Start Spring MVC Demo
 
     $ cd yoga-demos/yoga-demo-springmvc/
     $ mvn jetty:run
@@ -36,7 +32,7 @@ Choose to start either the Spring MVC or RESTEasy demo, and follow the direction
     [INFO] Started Jetty Server
     [INFO] Starting scanner at interval of 10 seconds.
 
-#### RESTEasy
+### ... or Start the RESTEasy Demo
 
     $ cd yoga-demos/yoga-demo-resteasy/
     $ mvn jetty:run
