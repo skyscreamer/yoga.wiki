@@ -10,7 +10,7 @@
     Receiving objects: 100% (2028/2028), 300.86 KiB, done.
     Resolving deltas: 100% (676/676), done.
 
-### Install maven artifacts
+### Install Maven artifacts
 
     $ cd yoga
     $ mvn install
@@ -23,7 +23,7 @@
     [INFO] Final Memory: 15M/81M
     [INFO] ------------------------------------------------------------------------
 
-### Start Spring MVC Demo
+### Start Spring MVC demo
 
     $ cd yoga-demos/yoga-demo-springmvc/
     $ mvn jetty:run
@@ -32,7 +32,7 @@
     [INFO] Started Jetty Server
     [INFO] Starting scanner at interval of 10 seconds.
 
-### ... or Start the RESTEasy Demo
+### ... or Start the RESTEasy demo
 
     $ cd yoga-demos/yoga-demo-resteasy/
     $ mvn jetty:run
@@ -41,7 +41,7 @@
     [INFO] Started Jetty Server
     [INFO] Starting scanner at interval of 10 seconds.
 
-### Try It Out
+### Try it out
 
 Once the demo is started, load the home page in your web browser: [http://localhost:8080/](http://localhost:8080/)
 
