@@ -46,3 +46,7 @@
 Once the demo is started, load the home page in your web browser: [http://localhost:8080/](http://localhost:8080/)
 
 Click around on some of the URLs to get an idea for how selectors control the data returned.  Run the demo race to see a simulation of Yoga versus traditional REST navigation from a user perspective.
+
+### Feeling lazy?
+
+We keep a copy of the Yoga demo (Spring MVC) running here: [http://yoga-demo-springmvc.cloudfoundry.com/](http://yoga-demo-springmvc.cloudfoundry.com/)
