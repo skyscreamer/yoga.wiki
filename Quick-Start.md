@@ -41,6 +41,8 @@
     [INFO] Started Jetty Server
     [INFO] Starting scanner at interval of 10 seconds.
 
+### Try It Out
+
 Once the demo is started, load the home page in your web browser: [http://localhost:8080/](http://localhost:8080/)
 
 Click around on some of the URLs to get an idea for how selectors control the data returned.  Run the demo race to see a simulation of Yoga versus traditional REST navigation from a user perspective.
