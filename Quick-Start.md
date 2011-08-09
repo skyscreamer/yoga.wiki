@@ -1,6 +1,6 @@
 # Quick Start
 
-## Download source code
+### Download source code
 
     $ git clone git://github.com/skyscreamer/yoga.git yoga
     Cloning into yoga...
@@ -10,7 +10,7 @@
     Receiving objects: 100% (2028/2028), 300.86 KiB, done.
     Resolving deltas: 100% (676/676), done.
 
-## Install maven artifacts
+### Install maven artifacts
 
     $ cd yoga
     $ mvn install
@@ -23,11 +23,11 @@
     [INFO] Final Memory: 15M/81M
     [INFO] ------------------------------------------------------------------------
 
-## Run Demo
+### Run Demo
 
-Choose to start the demo for either Spring MVC or RESTEasy, and follow the direction below:
+Choose to start either the Spring MVC or RESTEasy demo, and follow the direction below:
 
-### Spring MVC
+#### Spring MVC
 
     $ cd yoga-demos/yoga-demo-springmvc/
     $ mvn jetty:run
@@ -36,7 +36,7 @@ Choose to start the demo for either Spring MVC or RESTEasy, and follow the direc
     [INFO] Started Jetty Server
     [INFO] Starting scanner at interval of 10 seconds.
 
-### RESTEasy
+#### RESTEasy
 
     $ cd yoga-demos/yoga-demo-resteasy/
     $ mvn jetty:run
