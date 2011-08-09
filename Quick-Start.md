@@ -1,6 +1,6 @@
 # Quick Start
 
-### Download source code
+## Download source code
 
     $ git clone git://github.com/skyscreamer/yoga.git yoga
     Cloning into yoga...
@@ -10,7 +10,7 @@
     Receiving objects: 100% (2028/2028), 300.86 KiB, done.
     Resolving deltas: 100% (676/676), done.
 
-### Install maven artifacts
+## Install maven artifacts
 
     $ cd yoga
     $ mvn install
@@ -23,7 +23,11 @@
     [INFO] Final Memory: 15M/81M
     [INFO] ------------------------------------------------------------------------
 
-### Run Spring MVC Demo
+## Run Demo
+
+Choose to start the demo for either Spring MVC or RESTEasy, and follow the direction below:
+
+### Spring MVC
 
     $ cd yoga-demos/yoga-demo-springmvc/
     $ mvn jetty:run
@@ -32,4 +36,15 @@
     [INFO] Started Jetty Server
     [INFO] Starting scanner at interval of 10 seconds.
 
-Open up the front page of the demo here: [http://localhost:8080/](http://localhost:8080/)
+### RESTEasy
+
+    $ cd yoga-demos/yoga-demo-resteasy/
+    $ mvn jetty:run
+    ...
+    2011-08-09 08:56:01.213::INFO:  Started SelectChannelConnector@0.0.0.0:8080
+    [INFO] Started Jetty Server
+    [INFO] Starting scanner at interval of 10 seconds.
+
+Once the demo is started, load demo here: [http://localhost:8080/](http://localhost:8080/)
+
+Click around on some of the links to get an idea for how selectors can control the data returned.  Run the demo on the page to see the difference between Yoga and traditional REST navigation from a user perspective.
