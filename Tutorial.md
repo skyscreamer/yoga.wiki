@@ -1,4 +1,4 @@
-# Quick Start
+# Tutorial
 
 ## Spring MVC
 
