@@ -16,7 +16,6 @@ Want to play around with our demo version?  You can follow the directions on our
 * [[Yoga-Architecture]]
 * [[Yoga-And-Spring]]
 * [[Yoga-And-RESTEasy]]
-* [[Yoga-Selectors]]
 * [[Quick-start]]
 * [[Tutorial]]
 * [[Roadmap]]
