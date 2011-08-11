@@ -37,7 +37,8 @@ Want to play around with our demo version?  You can follow the directions on our
 
 ## Vendor Love
 
-![Thanks to CloudBees for continuous integration!](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)
+[![Thanks to CloudBees for continuous integration!](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)](http://www.cloudbees.com)
+
 
 ## License
 
