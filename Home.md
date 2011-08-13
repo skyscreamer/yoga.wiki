@@ -35,7 +35,9 @@ Want to play around with our demo version?  You can follow the directions on our
 
 * [[GitHub-Best-Practices]]
 
-## Vendor Love
+## Build Status
+
+[Review build status here](https://skyscreamer.ci.cloudbees.com/)
 
 [![Thanks to CloudBees for continuous integration!](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)](http://www.cloudbees.com)
 
