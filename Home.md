@@ -12,10 +12,7 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 Want to play around with our demo version?  You can follow the directions on our [[Quick-start]] or take a look at the [Yoga Demo on Cloudfoundry](http://yoga-demo-springmvc.cloudfoundry.com/)
 
 ## More
-* [[Yoga-Definition]]
-* [[Yoga-Architecture]]
-* [[Yoga-And-Spring]]
-* [[Yoga-And-RESTEasy]]
+* [[What is Yoga?]]
 * [[Quick-start]]
 * [[Tutorial SpringMVC]]
 * [[Roadmap]]
