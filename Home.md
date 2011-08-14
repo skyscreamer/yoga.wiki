@@ -18,7 +18,6 @@ Want to play around with our demo version?  You can follow the directions on our
 * [[Tutorial (RestEasy)]]
 * [[Configuring Resources with FieldPopulators]]
 * [[Roadmap]]
-* [[Extending-Yoga]]
 
 ## News
 
