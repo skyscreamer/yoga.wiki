@@ -1,5 +1,30 @@
 # Tutorial
 
+Suppose you have an existing User domain object, that you would like to expose as a REST resource:
+
+    public class User
+    {
+        private long _id;
+        private String _name;
+        private Set&lt;Artist&gt; _favoriteArtists;
+    
+        public long getId()
+        {
+            return _id;
+        }
+    
+        public String getName()
+        {
+            return _name
+        }
+    
+        public Set<Artist> getFavoriteArtists()
+        {
+            return _favoriteArtists;
+        }
+    }
+
+
 ## Spring MVC
 
 This is a quick start for an existing Spring MVC RESTful API using annotation-based controllers.
