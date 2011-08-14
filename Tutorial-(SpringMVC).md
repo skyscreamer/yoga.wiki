@@ -46,7 +46,24 @@ Add the following to your pom.xml, and define yoga.version to the current number
 
 Make sure your SpringMVC controller supports RESTful URLs. In this example, we are supporting GET requests to `/user` (to retrieve all users) and `/user/{id}` (to retrieve a single user by id number)
 
-### 2. Configure
+    @Controller
+    @RequestMapping("/user")
+    public class UserController extends AbstractController<User>
+    {
+        @RequestMapping
+        public List<User> getUsers()
+        {
+            return _userService.findAllUsers();
+        }
+
+        @RequestMapping("/{id}")
+        public User getUser( @PathVariable long id )
+        {
+            return _userService.findUser( id );
+        }
+    }
+
+### 3. Configuration
 
 Add Yoga to your Spring configuration files.
 
