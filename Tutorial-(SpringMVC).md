@@ -6,7 +6,7 @@ Suppose you have an existing User domain object, that you would like to expose a
     {
         private long _id;
         private String _name;
-        private Set&lt;Artist&gt; _favoriteArtists;
+        private Set<Artist> _favoriteArtists;
     
         public long getId()
         {
