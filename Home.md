@@ -17,7 +17,7 @@ Want to play around with our demo version?  You can follow the directions on our
 * [[Yoga-And-Spring]]
 * [[Yoga-And-RESTEasy]]
 * [[Quick-start]]
-* [[Tutorial]]
+* [[Tutorial SpringMVC]]
 * [[Roadmap]]
 * [[Extending-Yoga]]
 
