@@ -1,4 +1,4 @@
-# Tutorial (SpringMVC)
+# Tutorial for SpringMVC
 
 Suppose you have an existing User domain object, that you would like to expose as a REST resource:
 
