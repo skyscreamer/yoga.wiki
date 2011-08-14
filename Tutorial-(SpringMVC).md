@@ -25,32 +25,26 @@ Suppose you have an existing User domain object, that you would like to expose a
     }
 
 
-## Spring MVC
-
-This is a quick start for an existing Spring MVC RESTful API using annotation-based controllers.
-
-### 0. Quick Start Spring MVC Setup
-
-For starters, create a non-Yoga RESTful user controller that returns a JSON representation of the data.  You can skip this step or just use it for reference if you already have an working application.
-
-TODO
-
 ### 1. Maven
 
 Import the relevant Yoga projects.
 
-Add the following to your pom.xml:
+Add the following to your pom.xml, and define yoga.version to the current number (0.2.0 as of this writing):
 
     <dependency>
         <groupId>org.skyscreamer</groupId>
         <artifactId>yoga-core</artifactId>
-        <version>0.1.0</version>
+        <version>${yoga.version}</version>
     </dependency>
     <dependency>
         <groupId>org.skyscreamer</groupId>
         <artifactId>yoga-springmvc</artifactId>
-        <version>0.1.0</version>
+        <version>${yoga.version}</version>
     </dependency>
+
+### 2. Controllers
+
+Make sure your SpringMVC controller supports RESTful URLs. In this example, we are supporting GET requests to `/user` (to retrieve all users) and `/user/{id}' (to retrieve a single user by id number)
 
 ### 2. Configure
 
