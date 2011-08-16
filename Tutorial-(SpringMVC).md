@@ -114,7 +114,7 @@ Notice that the User object has a property named **favoriteArtists**, which is a
 
     /user/1.json?selector=:(id,name,favoriteArtists:(name,currentRecordLabel))
 
-5. Using @Core Annotation
+### 5. Using @Core Annotation
 
 Identify "default" fields you want to always be returned, and add Yoga's @Core annotation to their getters, as follows:
 
@@ -130,20 +130,4 @@ Identify "default" fields you want to always be returned, and add Yoga's @Core a
 
 All getters with this annotation will automatically be populated in the responses.  If you do not add an annotation the field will be optional and will appear if it is specified in the Yoga selector.
 
-### 4. FieldPopulator
 
-Create a field populator for each entity.
-
-TODO
-
-### 5. Controller
-
-Update your controller.
-
-TODO
-
-### 6. Complete
-
-Test it out!
-
-TODO
