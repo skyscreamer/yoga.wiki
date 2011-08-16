@@ -65,21 +65,36 @@ Make sure your SpringMVC controller supports RESTful URLs. In this example, we a
 
 ### 3. Configuration
 
-Add Yoga to your Spring configuration files.
+Next, register our supplied custom ModelAndViewResolver with your Spring MVC configuration. This is easy if you are using annotation configuration for your SpringMVC controllers (Spring 3.0 required):
 
-In your dispatcher configuration file (the one you reference in the DispatcherServlet definition in web.xml), update your AnnotationMethodHandlerAdapter to user Yoga's resolvers:
-
-	<bean name="handlerAdapter"
-		class="org.springframework.web.servlet.mvc.annotation.AnnotationMethodHandlerAdapter">
-		<property name="customModelAndViewResolver">
-			<bean class="org.skyscreamer.yoga.springmvc.view.SelectorModelAndViewResolver">
-				<property name="resultMapper" ref="resultMapper" />
-			</bean>
-		</property>
-        <property name="customArgumentResolver">
-            <bean class="org.skyscreamer.yoga.springmvc.view.SelectorWebArgumentResolver"/>
+    <bean name="handlerAdapter" class="org.springframework.web.servlet.mvc.annotation.AnnotationMethodHandlerAdapter">
+        <property name="customModelAndViewResolvers">
+            <list>
+                <bean class="org.skyscreamer.yoga.springmvc.view.YogaModelAndViewResolver" p:viewResolver-ref="viewResolver"/>
+            </list>
         </property>
-	</bean>
+    </bean>
+
+    <bean name="viewResolver" class="org.springframework.web.servlet.view.ContentNegotiatingViewResolver"
+        p:order="1" p:ignoreAcceptHeader="true">
+        <property name="mediaTypes">
+            <map>
+                <entry key="json"  value="application/json"/>
+                <entry key="xml"   value="application/xml"/>
+                <entry key="xhtml" value="text/html"/>
+            </map>
+        </property>
+        <property name="defaultViews">
+            <list>
+                <bean class="org.skyscreamer.yoga.springmvc.view.JsonSelectorView"/>
+                <bean class="org.skyscreamer.yoga.springmvc.view.XmlSelectorView"/>
+                <bean class="org.skyscreamer.yoga.springmvc.view.XhtmlSelectorView"/>
+            </list>
+        </property>
+    </bean>
+
+You can see that we have elected to support rendering your REST resources in JSON, XML, or XHTML response format. Of course, you can remove any formats that you don't wish to support from the viewResolver configuration.
+
 
 In your general application context configuration, define a result traverser for Hibernate:
 
