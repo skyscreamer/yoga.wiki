@@ -14,8 +14,8 @@ Want to play around with our demo version?  You can follow the directions on our
 ## More
 * [[What is Yoga?]]
 * [[Quick-start]]
-* [[Tutorial (SpringMVC)]]
-* [[Tutorial (RestEasy)]]
+* [[Tutorial: SpringMVC]]
+* [[Tutorial: RestEasy]]
 * [[Configuring Resources with FieldPopulators]]
 * [[Roadmap]]
 
