@@ -1,5 +1,3 @@
-# Tutorial for SpringMVC
-
 Suppose you have an existing User domain object, that you would like to expose as a REST resource:
 
     public class User
@@ -132,17 +130,13 @@ One way to designate a property as a Core property is to use the @Core annotatio
         return _name
     }
 
-Now, a request to:
+Now, the following request will render the id and name properties of the User resource.
 
     /user/1.json
 
-will render the id and name properties of the User resource.
-
-A request to:
+And this request will render the id and name fields of the User resource as well as the name and currentRecordLabel fields of all of the user's favorite artists. 
 
     /user/1.json?selector=:(favoriteArtists:(name,currentRecordLabel))
-
-will render the id and name fields of the User resource as well as the name and currentRecordLabel fields of all of the user's favorite artists.
 
 ### 6. Advanced Yoga
 
