@@ -133,11 +133,15 @@ One way to designate a property as a Core property is to use the @Core annotatio
     }
 
 Now, a request to:
+
     /user/1.json
+
 will render the id and name properties of the User resource.
 
 A request to:
+
     /user/1.json?selector=:(favoriteArtists:(name,currentRecordLabel))
+
 will render the id and name fields of the User resource as well as the name and currentRecordLabel fields of all of the user's favorite artists.
 
 ### 6. Advanced Yoga
