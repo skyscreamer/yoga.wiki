@@ -116,18 +116,33 @@ Notice that the User object has a property named **favoriteArtists**, which is a
 
 ### 5. Using @Core Annotation
 
-Identify "default" fields you want to always be returned, and add Yoga's @Core annotation to their getters, as follows:
+As you can imagine, these selector strings can get very verbose for rich resources or complex object graphs. To simplify the selectors, you can designate certain properties of your REST resource as Core properties. Core properties will always be returned when the resource is rendered, and do not need to be named in the Selector.
+
+One way to designate a property as a Core property is to use the @Core annotation that is supplied with the Yoga libraries. Here, we apply the annotation to two getter methods of the User class:
 
     @Core
-    public long getId() {
-        return id;
+    public long getId()
+    {
+        return _id;
     }
-
+    
     @Core
-    public String getName() {
-        return name;
+    public String getName()
+    {
+        return _name
     }
 
-All getters with this annotation will automatically be populated in the responses.  If you do not add an annotation the field will be optional and will appear if it is specified in the Yoga selector.
+Now, a request to:
+    /user/1.json
+will render the id and name properties of the User resource.
 
+A request to:
+    /user/1.json?selector=:(favoriteArtists:(name,currentRecordLabel))
+will render the id and name fields of the User resource as well as the name and currentRecordLabel fields of all of the user's favorite artists.
+
+### 6. Advanced Yoga
+
+This is a great example for getting started quickly, and seeing what you can do with selectors in Yoga. We've been operating under the naive (but fun!) assumption that all of the data you would like to expose to REST requests is encapsulated in properties on your model objects, and that you want to expose all of your model data to anyone who asks.
+
+To learn how to perform a more controlled deployment of Yoga, proceed to [[Configuring Resources with FieldPopulators]]
 
