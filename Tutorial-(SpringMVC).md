@@ -95,14 +95,26 @@ Next, register our supplied custom ModelAndViewResolver with your Spring MVC con
 
 You can see that we have elected to support rendering your REST resources in JSON, XML, or XHTML response format. Of course, you can remove any formats that you don't wish to support from the viewResolver configuration.
 
+Finally, in your application context register the ResultTraverser, which will navigate your nested object graph to return results that match what is requested by the Selector:
 
-In your general application context configuration, define a result traverser for Hibernate:
+    <bean id="resultTraverser" class="org.skyscreamer.yoga.mapper.ResultTraverser" />
 
-	<bean id="resultTraverser" class="org.skyscreamer.yoga.springmvc.mapper.HibernateResultTraverser" />
+### 4. Deploy and Run
 
-### 3. DTO/Entity
+Start your server. You can now issue a browser request to your controller, passing in `selector` as a request parameter to determine what fields of the User object will be rendered in the response:
 
-Wire your entities.
+    /user.json?selector=:(id,name)
+
+Check out the other supported formats:
+
+    /user.xml?selector=:(id,name)
+    /user.xhtml?selector=:(id,name)
+
+Notice that the User object has a property named **favoriteArtists**, which is a complex property type (set of Artist objects). If the Artist object has properties to render, you can name them in a nested selector. This request retrieves data for the user with ID#1, along with some information about his favorite artists:
+
+    /user/1.json?selector=:(id,name,favoriteArtists:(name,currentRecordLabel))
+
+5. Using @Core Annotation
 
 Identify "default" fields you want to always be returned, and add Yoga's @Core annotation to their getters, as follows:
 
