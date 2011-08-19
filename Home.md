@@ -11,6 +11,10 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 
 Want to play around with our demo version?  You can follow the directions on our [[Quick-start]] or take a look at the [Yoga Demo on Cloudfoundry](http://yoga-demo-springmvc.cloudfoundry.com/)
 
+## Latest
+
+The latest version is 0.2.0.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
+
 ## Documentation
 * [[Quick-start]]
 * [[Tutorial: SpringMVC]]
@@ -32,12 +36,11 @@ Want to play around with our demo version?  You can follow the directions on our
 
 * [[GitHub-Best-Practices]]
 
-## Build Status
-
-[Review build status here](https://skyscreamer.ci.cloudbees.com/)
+## Vendor Love
 
 [![Thanks to CloudBees for continuous integration!](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)](http://www.cloudbees.com)
 
+[![Thanks to JetBrains for our open source IntelliJ licenses!](http://www.jetbrains.com/img/logos/banner_general.gif)](http://www.jetbrains.com/idea/)
 
 ## License
 
