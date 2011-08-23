@@ -15,7 +15,13 @@ Want to play around with our demo version?  You can follow the directions on our
 
 Our latest version is 0.2.0.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
 
-You can download artifacts manually from [Maven Central](http://search.maven.org/#browse%7C-1433052131), but you'll probably find it a lot easier to just get the libraries through your application's maven configuration.  Check our [[Quick-start]] for details.
+You can download artifacts manually from [Maven Central](http://search.maven.org/#browse%7C-1433052131), but it'll be easier to have your pom.xml do it for you:
+
+    <dependency>
+        <groupId>org.skyscreamer</groupId>
+        <artifactId>yoga</artifactId>
+        <version>0.2.0</version>
+    </dependency>
 
 ## Documentation
 * [[Quick-start]]
