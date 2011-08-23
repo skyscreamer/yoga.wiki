@@ -11,9 +11,11 @@ It lives between the Controller and the View.  Yoga transforms and enhances the 
 
 Want to play around with our demo version?  You can follow the directions on our [[Quick-start]] or take a look at the [Yoga Demo on Cloudfoundry](http://yoga-demo-springmvc.cloudfoundry.com/)
 
-## Latest
+## Download
 
-The latest version is 0.2.0.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
+Our latest version is 0.2.0.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
+
+You can download artifacts manually from [Maven Central](http://search.maven.org/#browse%7C-1433052131), but you'll probably find it a lot easier to just get the libraries through your application's maven configuration.  Check our [[Quick-start]] for details.
 
 ## Documentation
 * [[Quick-start]]
@@ -24,11 +26,13 @@ The latest version is 0.2.0.  [Review build status here.](https://skyscreamer.ci
 
 ## News
 
+**8/23/2011** Version 0.2.0 released!  This is our alpha release of core functionality.
+
 **8/7/2011** Created demo site on Cloudfoundry: http://yoga-demo-springmvc.cloudfoundry.com/
 
 **7/26/2011** Version 0.2.0 release milestone defined.  Slated for August.
 
-**6/28/2011** Version 0.1.0 available for early alpha developers
+**6/28/2011** Version 0.1.0 released for pre-alpha developers
 
 **6/22/2011** ["Yoga framework for REST-like partial resource access" by William Vambenepe](http://stage.vambenepe.com/archives/1787)
 
