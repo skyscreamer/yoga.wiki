@@ -1,6 +1,6 @@
 # Welcome to Yoga!
 
-Yoga makes your existing MVC-based REST framework on Java (for now) **faster** and **more flexible**.
+Yoga makes new and existing Java-based REST applications **faster** and **more flexible**.
 
 It lives between the Controller and the View.  Yoga transforms and enhances the results of a Controller call in a few ways:
 
