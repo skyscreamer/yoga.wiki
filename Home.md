@@ -1,4 +1,4 @@
-# Welcome to Boga!
+# Welcome to Yoga!
 
 Yoga makes new and existing Java-based REST applications **faster** and **more flexible**.
 
