@@ -1,0 +1,28 @@
+The Yoga framework supports a construct called **FieldPopulators**. For each resource (e.g. User) in your REST API, you have the option of defining a corresponding FieldPopulator. The FieldPopulator allows gives you to precisely configure what resource data will be available to consumers of your API, and it allows you keep that configuration logic separated from your model. 
+
+You create a FieldPopulator by implementing the **FieldPopulator\<T\>** interface, which is typed to your resource. Here is a sample FieldPopulator implementation for the User class:
+
+
+    public class UserFieldPopulator implements FieldPopulator<User>
+    {
+        public List<String> getCoreFields()
+        {
+            return Arrays.asList( "id", "name" );
+        }
+
+        public List<String> getSupportedFields()
+        {
+            return Arrays.asList( "id", "name", "favoriteArtists" );
+        }
+
+        public String getUriTemplate()
+        {
+            return "/user/{id}";
+        }
+    }
+
+The **getCoreFields** method allows you to enumerate which fields of the resource are Core fields, as described in the Tutorial section. Naming a field in this method has the exact same effect as using the **@Core** annotation on the corresponding getter method in the model object. This method may return an empty list to specify no core fields.
+
+The **getSupportedFields** method allows you to restrict which properties of your model object will be available for query in a selector expression. If a client specifies a field in a selector expression that is not a supported field, it will be ignored when Yoga renders the response. This method may return null to specify that all readable properties of the model object are supported fields.
+
+The **getUriTemplate** method allows you to specify the format of the hypertext link to a specific instance of the REST resource. Note that you can use the brackets { and } to wrap wildcard expressions that correspond to readable properties of the model object. So in this example, we have a URI Template of **/user/{id}**. If the Yoga framework renders a URI for a User object with an **id** of 5, the URI will be `/user/5`. This method may return null to indicate that Yoga wil not render a URI for this resource.
