@@ -28,7 +28,24 @@ The **getSupportedFields** method allows you to restrict which properties of you
 
 The **getUriTemplate** method allows you to specify the format of the hypertext link to a specific instance of the REST resource. Note that you can use the brackets { and } to wrap wildcard expressions that correspond to readable properties of the model object. So in this example, we have a URI Template of **/user/{id}**. If the Yoga framework renders a URI for a User object with an **id** of 5, the URI will be `/user/5`. This method may return null to indicate that Yoga wil not render a URI for this resource.
 
-### 2. Using FieldPopulatorSupport
+### 2. Registering Your FieldPopulator
+
+Once you define your FieldPopulator, you will need to register it to make it available to the Yoga Framework. Here is the configuration to add it to the **FieldPopulatorRegistry**, which is injected into Yoga's **ResultTraverser**.
+
+    <bean id="resultTraverser" class="org.skyscreamer.yoga.mapper.ResultTraverser"
+          p:fieldPopulatorRegistry-ref="fieldPopulatorRegistry" p:classFinderStrategy-ref="hibernateClassFinder"/>
+
+    <bean id="fieldPopulatorRegistry" class="org.skyscreamer.yoga.populator.DefaultFieldPopulatorRegistry">
+        <constructor-arg>
+            <list>
+                <bean class="org.skyscreamer.yoga.demo.dto.UserFieldPopulator"/>
+            </list>
+        </constructor-arg>
+    </bean>
+
+Now, any requests for resources of the type User will be subject to the settings defined in your FieldPopulator.
+
+### 3. Using FieldPopulatorSupport
 
 Instead of implementing the **FieldPopulator<T>** interface, you can implement the provided abstract convenience class **FieldPopulatorSupport<T>**. This class provides default implementations of the interface methods. The default implementations define no core fields, allow all readable properties to be supported, and define no URI Template.
 
@@ -44,4 +61,6 @@ Here is a usage of the support class:
 
 Here, we explicitly define the core fields on the User object, but we accept the default implementations of **getSupportedFields** and **getUriTemplate**. 
 
-### 3. Defining Extra Fields
+### 4. Defining Extra Fields
+
+There may not always be a clean mapping between fields that you want to make available in your REST API, and fields that are readable properties in your model object.
