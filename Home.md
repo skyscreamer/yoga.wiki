@@ -13,14 +13,14 @@ Want to play around with our demo version?  You can follow the directions on our
 
 ## Download
 
-Our latest version is 0.2.0.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
+Our latest version is **0.2.1**.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
 
 You can download artifacts manually from [Maven Central](http://search.maven.org/#browse%7C-1433052131), but it'll be easier to have your pom.xml do it for you:
 
     <dependency>
         <groupId>org.skyscreamer</groupId>
         <artifactId>yoga</artifactId>
-        <version>0.2.0</version>
+        <version>0.2.1</version>
     </dependency>
 
 ## Documentation
@@ -31,6 +31,8 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
 * [[Roadmap]]
 
 ## News
+
+**9/1/2011** Version 0.2.1 released.  New @ExtraField functionality.
 
 **8/23/2011** Version 0.2.0 released!  This is our alpha release of core functionality.
 
