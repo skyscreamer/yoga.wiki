@@ -50,6 +50,8 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
 
 ## Vendor Love
 
+We love the companies that give back to the Open Source community.  This project appreciates the support of both CloudBees, who let's us user their Jenkins-as-a-Service for continuous integration, and JetBrains, which provides us with licenses to the top-notch IntelliJ IDE.
+
 [![Thanks to CloudBees for continuous integration!](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)](http://www.cloudbees.com)
 
 [![Thanks to JetBrains for our open source IntelliJ licenses!](http://www.jetbrains.com/img/logos/banner_general.gif)](http://www.jetbrains.com/idea/)
