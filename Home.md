@@ -42,7 +42,7 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
 
 **6/28/2011** Version 0.1.0 released for pre-alpha developers
 
-**6/22/2011** ["Yoga framework for REST-like partial resource access" by William Vambenepe](http://stage.vambenepe.com/archives/1787)
+**6/22/2011** ["Yoga framework for REST-like partial resource access"](http://stage.vambenepe.com/archives/1787) on William Vambenepe's blog
 
 ## Contributors' resources:
 
