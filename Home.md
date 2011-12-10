@@ -31,8 +31,9 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
 * [[Roadmap]]
 
 ## News
+**12/10/2011** Candidate for milestone 0.3.0 slated for release.
 
-**9/28/2011** [Milestone for 0.3.0](https://github.com/skyscreamer/yoga/issues?milestone=2&sort=created&direction=desc&state=open) defined.  Slated for October.
+**9/28/2011** [Milestone for 0.3.0](https://github.com/skyscreamer/yoga/issues?milestone=2&sort=created&direction=desc&state=open) defined.  Slated for December.
 
 **9/1/2011** Version 0.2.1 released.  New @ExtraField functionality.
 
