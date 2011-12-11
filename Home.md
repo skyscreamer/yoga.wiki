@@ -32,7 +32,7 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
     </dependency>
 
 ## News
-**12/10/2011** Candidate for milestone 0.3.0 slated for release.
+**12/10/2011** Documentation updated.  Milestone 0.3.0 is almost here!
 
 **9/28/2011** [Milestone for 0.3.0](https://github.com/skyscreamer/yoga/issues?milestone=2&sort=created&direction=desc&state=open) defined.  Slated for December.
 
