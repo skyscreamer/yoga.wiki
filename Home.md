@@ -1,14 +1,15 @@
-# Welcome to Yoga!
+# Yoga
 
 Yoga enables relational queries on existing REST implementations to accelerate query performance and development time.
 
-## Getting Started
+## Introduction
 * For a quick explanation, checkout our [README](https://raw.github.com/skyscreamer/yoga/master/README)
 * For more detailed explanation with diagrams, check our article on [[REST-Selectors]] in Yoga
 * We have a running [Yoga Demo on Cloudfoundry](http://yoga-demo-springmvc.cloudfoundry.com/) if you want to play around
+
+## Getting Started
 * The [[Quick-start]] will help you get the demo running on your own box
 
-## Programmers Resources
 We have two quick tutorials to show you how to get Yoga wired into a new or existing REST server:
 
 * [[Tutorial: SpringMVC]]
