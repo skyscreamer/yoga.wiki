@@ -1,15 +1,23 @@
 # Welcome to Yoga!
 
-Yoga makes new and existing Java-based REST applications **faster** and **more flexible**.
+Yoga enables relational queries on existing REST implementations to accelerate query performance and development time.
 
-It lives between the Controller and the View.  Yoga transforms and enhances the results of a Controller call in a few ways:
+## Getting Started
+* For a quick explanation, checkout our [README](https://raw.github.com/skyscreamer/yoga/master/README)
+* For more detailed explanation with diagrams, check our article on [[REST-Selectors]] in Yoga
+* We have a running [Yoga Demo on Cloudfoundry](http://yoga-demo-springmvc.cloudfoundry.com/) if you want to play around
+* The [[Quick-start]] will help you get the demo running on your own box
 
-1. [[REST-Selectors]] - Select the information you want -- no more, no less -- at runtime.
-2. [[Yoga-and-HATEAOS]] - Using the RESTEasy implementation will allow you to have links between "resources."  Longer term, the plan is to have a full fledged REST API framework that will allow you to expose enough meta data/links to "surf the API" on a running server.  Call it truly self-documenting REST.
+## Programmers Resources
+We have two quick tutorials to show you how to get Yoga wired into a new or existing REST server:
 
-## Demo
+* [[Tutorial: SpringMVC]]
+* [[Tutorial: RestEasy]]
 
-Want to play around with our demo version?  You can follow the directions on our [[Quick-start]] or take a look at the [Yoga Demo on Cloudfoundry](http://yoga-demo-springmvc.cloudfoundry.com/)
+## Additional Documentation
+* [[Configuring Resources with FieldPopulators]]
+* [[Yoga-and-HATEAOS]] - Using the [RESTEasy](http://www.jboss.org/resteasy) implementation provides links between "resources."  HATEOS illustrates a truly self-documenting REST API that exposes meta data/links to "surf the API" on a running server.
+* [[Roadmap]]
 
 ## Download
 
@@ -22,13 +30,6 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
         <artifactId>yoga</artifactId>
         <version>0.2.1</version>
     </dependency>
-
-## Documentation
-* [[Quick-start]]
-* [[Tutorial: SpringMVC]]
-* [[Tutorial: RestEasy]]
-* [[Configuring Resources with FieldPopulators]]
-* [[Roadmap]]
 
 ## News
 **12/10/2011** Candidate for milestone 0.3.0 slated for release.
@@ -47,13 +48,13 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
 
 **6/22/2011** ["Yoga framework for REST-like partial resource access"](http://stage.vambenepe.com/archives/1787) on William Vambenepe's blog
 
-## Contributors' resources:
+## Resources for Yoga Contributors:
 
 * [[GitHub-Best-Practices]]
 
 ## Vendor Love
 
-We love the companies that give back to the Open Source community.  This project appreciates the support of both CloudBees, who let's us user their Jenkins-as-a-Service for continuous integration, and JetBrains, which provides us with licenses to the top-notch IntelliJ IDE.
+We love the companies that give back to the Open Source community.  Yoga appreciates the support of CloudBees and JetBrains.
 
 [![Thanks to CloudBees for continuous integration!](http://web-static-cloudfront.s3.amazonaws.com/images/badges/BuiltOnDEV.png)](http://www.cloudbees.com)
 
