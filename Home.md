@@ -25,17 +25,19 @@ We have two quick tutorials to show you how to get Yoga wired into a new or exis
 
 ## Download
 
-Our latest version is **0.2.1**.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
+Our latest version is **0.3.0**.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
 
 You can download artifacts manually from [Maven Central](http://search.maven.org/#browse%7C-1433052131), but it'll be easier to have your pom.xml do it for you:
 
     <dependency>
         <groupId>org.skyscreamer</groupId>
         <artifactId>yoga</artifactId>
-        <version>0.2.1</version>
+        <version>0.3.0</version>
     </dependency>
 
 ## News
+**12/14/2011** Milestone 0.3.0 (graphical selector builder interface) released!
+
 **12/10/2011** Documentation updated.  Milestone 0.3.0 is almost here!
 
 **9/28/2011** [Milestone for 0.3.0](https://github.com/skyscreamer/yoga/issues?milestone=2&sort=created&direction=desc&state=open) defined.  Slated for December.
