@@ -36,7 +36,7 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
     </dependency>
 
 ## News
-**12/14/2011** Milestone 0.3.0 (graphical selector builder interface) released!
+**12/14/2011** Milestone 0.3.0 released.  It includes a graphical interface to help developers build their own yoga selectors.
 
 **12/10/2011** Documentation updated.  Milestone 0.3.0 is almost here!
 
