@@ -3,7 +3,7 @@
 Yoga enables relational queries on existing REST implementations to accelerate query performance and development time.
 
 ## Introduction
-* For a quick explanation, checkout our [README](https://raw.github.com/skyscreamer/yoga/master/README)
+* For a quick explanation, checkout our [README](https://github.com/skyscreamer/yoga/blob/master/README.md)
 * For more detailed explanation with diagrams, check our article on [[REST-Selectors]] in Yoga
 
 ## Demo
