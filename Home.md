@@ -25,7 +25,7 @@ We have two quick tutorials to show you how to get Yoga wired into a new or exis
 
 ## Download
 
-Our latest version is **0.3.0**.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
+Our latest version is **0.4.0**.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
 
 You can download artifacts manually from [Maven Central](http://search.maven.org/#browse%7C-1433052131), but it'll be easier to have your pom.xml do it for you:
 
@@ -36,6 +36,8 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
     </dependency>
 
 ## News
+**2/13/2012** Released 0.4 as a step to 0.9.  Selector aliasing now included.
+
 **1/3/2012** Milestone 0.9 defined.  Approaching the final stretch to our first major release.
 
 **12/14/2011** Milestone 0.3.0 released.  It includes a graphical interface to help developers build their own yoga selectors.
