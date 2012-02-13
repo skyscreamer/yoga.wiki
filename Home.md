@@ -32,7 +32,7 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
     <dependency>
         <groupId>org.skyscreamer</groupId>
         <artifactId>yoga</artifactId>
-        <version>0.3.0</version>
+        <version>0.4.0</version>
     </dependency>
 
 ## News
