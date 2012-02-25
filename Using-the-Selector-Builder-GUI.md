@@ -1,0 +1,13 @@
+We've created a simple GUI that allows you to build selectors by simply clicking through the object tree.
+
+To use this GUI, simply replace the suffix of the URL with ".yoga".  You can play with an example on our running demo server [here](http://yoga-demo-springmvc.cloudfoundry.com/user/2.yoga).  It looks like this:
+
+[pic1]
+
+If I want to click through to find some songs my friends like, I may click on **favoriteArtists**, followed by **albums**, then **songs**.  As I click on each entity, it expands to show me available properties and children I can add the the request.  Simultaneously it refreshes the preview pane on the right hand side, so I can see how this changes the results:
+
+[pic2]
+
+The bottom of the selector page prints out the **load time** which is how long that particular query takes to return.  This is useful to give you an idea of how changes to the selector impact the responsiveness of your server.
+
+Note that the selector builder will ignore it if you try to select _core_ fields, since they are returned by default.  Also, remember that navigation links which are used to explore the API are disabled by default when a selector is added to the query.  This behavior can be changed in the configuration.
