@@ -95,7 +95,19 @@ You can see that we have elected to support rendering your REST resources in JSO
 
 Finally, in your application context register the ResultTraverser, which will navigate your nested object graph to return results that match what is requested by the Selector:
 
-    <bean id="resultTraverser" class="org.skyscreamer.yoga.mapper.ResultTraverser" />
+    <bean id="resultTraverser" class="org.skyscreamer.yoga.mapper.ResultTraverser">
+        <property name="enrichers">
+            <list>
+                <bean class="org.skyscreamer.yoga.mapper.enrich.HrefEnricher"/>
+                <bean class="org.skyscreamer.yoga.mapper.enrich.SelectorBuilderEnricher"/>
+                <bean class="org.skyscreamer.yoga.mapper.enrich.NavigationLinksEnricher"/>
+                <bean class="org.skyscreamer.yoga.mapper.enrich.ModelDefinitionBuilder"/>
+                <bean class="org.skyscreamer.yoga.mapper.enrich.MetadataLinkEnricher" p:metaDataService-ref="metaDataService"/>
+            </list>
+        </property>
+    </bean>
+
+The enrichers that are injected into the ResultTraverser implement Yoga's Enricher interface, and are used to customize the output format of the response. For example, you can control exactly how HREF or navigation links are displayed in the response.
 
 ### 4. Deploy and Run
 
@@ -143,4 +155,3 @@ And this request will render the id and name fields of the User resource as well
 This is a great example for getting started quickly, and seeing what you can do with selectors in Yoga. We've been operating under the naive (but fun!) assumption that all of the data you would like to expose to REST requests is encapsulated in properties on your model objects, and that you want to expose all of your model data to anyone who asks.
 
 To learn how to perform a more controlled deployment of Yoga, proceed to [[Configuring Resources with FieldPopulators]]
-
