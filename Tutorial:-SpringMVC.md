@@ -150,7 +150,23 @@ And this request will render the id and name fields of the User resource as well
 
     /user/1.json?selector=:(favoriteArtists:(name,currentRecordLabel))
 
-### 6. Advanced Yoga
+### 6. Using @URITemplate Annotation
+
+When deploying a REST interface, you will want the resources that you return to be addressable through a clean URI. You can use the class annotation @URITemplate to tell Yoga how to construct the URI for an instance of your resource. Here's an example:
+
+    @URITemplate("/user/{id}")
+    public class User
+    {
+        private long _id;
+        ......
+
+Here, the brackets around **id** tell Yoga to substitute the id field of the user instance in that part of the URI. So if the controller was returning the User object that had an id of 5, then the JSON response would include the following href field:
+
+    "href":"/user/5.json"
+
+If you do not specify a URI template through the class annotation (or through a FieldPopulator for the resource), then no href link will be returned as part of the response.
+
+### 7. Advanced Yoga
 
 This is a great example for getting started quickly, and seeing what you can do with selectors in Yoga. We've been operating under the naive (but fun!) assumption that all of the data you would like to expose to REST requests is encapsulated in properties on your model objects, and that you want to expose all of your model data to anyone who asks.
 
