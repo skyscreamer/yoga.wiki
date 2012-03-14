@@ -61,6 +61,3 @@ Here is a usage of the support class:
 
 Here, we explicitly define the core fields on the User object, but we accept the default implementations of **getSupportedFields** and **getUriTemplate**. 
 
-### 4. Defining Extra Fields
-
-There may not always be a clean mapping between fields that you want to make available in your REST API, and fields that are readable properties in your model object.
