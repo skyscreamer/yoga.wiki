@@ -47,7 +47,7 @@ Now, any requests for resources of the type User will be subject to the settings
 
 ### 3. Using FieldPopulatorSupport
 
-Instead of implementing the **FieldPopulator<T>** interface, you can implement the provided abstract convenience class **FieldPopulatorSupport<T>**. This class provides default implementations of the interface methods. The default implementations define no core fields, allow all readable properties to be supported, and define no URI Template.
+Instead of implementing the **FieldPopulator<T>** interface, you can extend the provided abstract convenience class **FieldPopulatorSupport<T>**. This class provides default implementations of the interface methods. The default implementations define no core fields, allow all readable properties to be supported, and define no URI Template.
 
 Here is a usage of the support class:
 
