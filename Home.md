@@ -38,6 +38,8 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
     </dependency>
 
 ## News
+**6/29/2012** Milestone 0.9.1 released.
+
 **3/18/2012** Milestone 0.9.0 released.  Can now create RESTful URL's around selector aliasing.
 
 **2/13/2012** Released 0.4 as a step to 0.9.  Selector aliasing now included.
