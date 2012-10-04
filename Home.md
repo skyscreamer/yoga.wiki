@@ -19,7 +19,7 @@ We have two quick tutorials to show you how to get Yoga wired into a new or exis
 * [[Tutorial: RestEasy]]
 
 ## Additional Documentation
-* [[Configuring Resources with FieldPopulators]]
+* [[Configuring Resources with YogaEntityConfigurations]]
 * [[Using the Selector Builder GUI]]
 * [[Using Yoga with Hibernate]]
 * [[Yoga-and-HATEAOS]] - Using the [RESTEasy](http://www.jboss.org/resteasy) implementation provides links between "resources."  HATEAOS illustrates a truly self-documenting REST API that exposes meta data/links to "surf the API" on a running server.
