@@ -34,10 +34,12 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
     <dependency>
         <groupId>org.skyscreamer</groupId>
         <artifactId>yoga</artifactId>
-        <version>0.9.3</version>
+        <version>0.9.4</version>
     </dependency>
 
 ## News
+**10/29/2012** Version 0.9.4 released.
+
 **9/21/2012** Version 0.9.3 released.
 
 **8/22/2012** Milestone 0.9.2 released.
