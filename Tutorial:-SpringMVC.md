@@ -1,3 +1,5 @@
+**This page is currently out of date.  We are working on an updated tutorial. - 10/31/2012**
+
 Suppose you have an existing User domain object, that you would like to expose as a REST resource:
 
     public class User
