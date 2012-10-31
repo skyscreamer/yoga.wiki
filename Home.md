@@ -8,15 +8,15 @@ Yoga enables relational queries on existing REST implementations to accelerate q
 
 ## Demo
 
-* We have a running [Yoga Demo on Cloudfoundry](http://yoga-demo-springmvc.cloudfoundry.com/) if you want to play around
-* The [[Quick-start]] will help you get the demo running on your own box
+We have a running [Yoga Demo](http://yoga.skyscreamer.org/user/1.yoga) if you want to play around
 
 ## Getting Started
 
 We have two quick tutorials to show you how to get Yoga wired into a new or existing REST server:
 
-* [[Tutorial: SpringMVC]]
-* [[Tutorial: RestEasy]]
+* The [[Quick-start]] will help you get the demo running on your own box
+* [[Tutorial: SpringMVC]] **Out of date - Needs updating**
+* [[Tutorial: RestEasy]] **Out of date - Needs updating**
 
 ## Additional Documentation
 * [[Configuring Resources with YogaEntityConfigurations]]
