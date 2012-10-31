@@ -1,11 +1,5 @@
 # Quick Start
 
-## Option 1: The REALLY quick start
-
-We keep a copy of the Yoga demo (Spring MVC) running here: [http://yoga-demo-springmvc.cloudfoundry.com/](http://yoga-demo-springmvc.cloudfoundry.com/)
-
-## Option 2: Download and run a Yoga server locally
-
 ### Download source code
 
     $ git clone git://github.com/skyscreamer/yoga.git yoga
