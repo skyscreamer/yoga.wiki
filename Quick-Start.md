@@ -10,11 +10,11 @@ We keep a copy of the Yoga demo (Spring MVC) running here: [http://yoga-demo-spr
 
     $ git clone git://github.com/skyscreamer/yoga.git yoga
     Cloning into yoga...
-    remote: Counting objects: 2028, done.
-    remote: Compressing objects: 100% (774/774), done.
-    remote: Total 2028 (delta 676), reused 2027 (delta 676)
-    Receiving objects: 100% (2028/2028), 300.86 KiB, done.
-    Resolving deltas: 100% (676/676), done.
+    remote: Counting objects: 9504, done.
+    remote: Compressing objects: 100% (3132/3132), done.
+    remote: Total 9504 (delta 4519), reused 9270 (delta 4297)
+    Receiving objects: 100% (9504/9504), 1.52 MiB | 472 KiB/s, done.
+    Resolving deltas: 100% (4519/4519), done.
 
 ### Install Maven artifacts
 
