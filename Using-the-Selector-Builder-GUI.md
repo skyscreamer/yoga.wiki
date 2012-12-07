@@ -1,6 +1,6 @@
 We've created a simple GUI that allows you to build selectors by simply clicking through the object tree.
 
-To use this GUI, simply replace the suffix of the URL with ".yoga".  You can play with an example on our running demo server [here](http://yoga-demo-springmvc.cloudfoundry.com/user/2.yoga).  It looks like this:
+To use this GUI, simply replace the suffix of the URL with ".yoga".  You can play with an example on our running demo server [here](http://yoga.skyscreamer.com/user/2.yoga).  It looks like this:
 
 ![Yoga Selector Builder (default)](https://github.com/skyscreamer/skyscreamer.github.com/raw/master/i/yoga-selector-builder1.png)
 
