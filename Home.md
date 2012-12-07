@@ -84,6 +84,8 @@ We love the companies that give back to the Open Source community.  Yoga appreci
 
 [![Thanks to JetBrains for our open source IntelliJ licenses!](http://www.jetbrains.com/img/logos/banner_general.gif)](http://www.jetbrains.com/idea/)
 
+[![Thanks to github for being awesome!](https://raw.github.com/github/media/master/logos/github_logo_social_coding_outlined.png)](http://github.com)
+
 ## License
 
 This project is licensed under [http://www.apache.org/licenses/LICENSE-2.0.txt](Apache License 2.0).
