@@ -27,17 +27,19 @@ We have two quick tutorials to show you how to get Yoga wired into a new or exis
 
 ## Download
 
-Our latest version is **0.9.4**.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
+Our latest version is **1.0.0-RC1**.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
 
 You can download artifacts manually from [Maven Central](http://search.maven.org/#browse%7C-1433052131), but it'll be easier to have your pom.xml do it for you:
 
     <dependency>
         <groupId>org.skyscreamer</groupId>
         <artifactId>yoga</artifactId>
-        <version>0.9.4</version>
+        <version>1.0.0-RC1</version>
     </dependency>
 
 ## News
+**12/7/2012** Version 1.0.0-RC1 released!
+
 **10/29/2012** Version 0.9.4 released.
 
 **9/21/2012** Version 0.9.3 released.
