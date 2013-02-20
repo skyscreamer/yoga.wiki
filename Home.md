@@ -10,9 +10,10 @@ Yoga enables relational queries on existing REST implementations to accelerate q
 
 ## Demo
 
-We have a running [Yoga Demo](http://yoga.skyscreamer.org/user/1.yoga) if you want to play around
-
+This introductory video shows how to plug Yoga into an existing application.
 [![ScreenShot](http://farm9.staticflickr.com/8234/8491231928_e971efe63c_z.jpg)](http://youtu.be/EaaoWTMfThE)
+
+We have a running [Yoga Demo](http://yoga.skyscreamer.org/user/1.yoga) if you want to play around
 
 ## Getting Started
 
