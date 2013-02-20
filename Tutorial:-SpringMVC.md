@@ -29,7 +29,7 @@ Suppose you have an existing User domain object, that you would like to expose a
 
 Import the relevant Yoga projects.
 
-Add the following to your pom.xml, and define yoga.version to the current number (0.2.0 as of this writing):
+Add the following to your pom.xml, and define yoga.version to the current number:
 
     <dependency>
         <groupId>org.skyscreamer</groupId>
