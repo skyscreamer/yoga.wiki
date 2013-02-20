@@ -1,8 +1,6 @@
 # Yoga
 
-Yoga enables relational queries on existing REST implementations to accelerate query performance and development time.
-
-[The main website is here](http://yoga.skyscreamer.org)
+Yoga enables relational queries on existing REST implementations to accelerate query performance and development time. Check out the [Project Website](http://yoga.skyscreamer.org/)!
 
 ## Introduction
 * For a quick explanation, checkout our [README](https://github.com/skyscreamer/yoga/blob/master/README.md)
