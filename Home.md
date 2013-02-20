@@ -8,12 +8,15 @@ Yoga enables relational queries on existing REST implementations to accelerate q
 * For a quick explanation, checkout our [README](https://github.com/skyscreamer/yoga/blob/master/README.md)
 * For more detailed explanation with diagrams, check our article on [[REST-Selectors]] in Yoga
 
-## Demo
+***
 
+### Video Demo
 This introductory video shows how to plug Yoga into an existing application.
 [![ScreenShot](http://farm9.staticflickr.com/8234/8491231928_e971efe63c_z.jpg)](http://youtu.be/EaaoWTMfThE)
 
+### Live Demo
 We have a running [Yoga Demo](http://yoga.skyscreamer.org/user/1.yoga) if you want to play around
+[![ScreenShot](http://farm9.staticflickr.com/8386/8491258022_f440ebe2b0_z.jpg)](http://yoga.skyscreamer.org/user/1.yoga)
 
 ## Getting Started
 
