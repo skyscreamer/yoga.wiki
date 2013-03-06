@@ -1,5 +1,3 @@
-**This page is currently out of date.  We are working on an updated tutorial. - 10/31/2012**
-
 Suppose you have an existing User domain object, that you would like to expose as a REST resource:
 
     public class User
@@ -106,16 +104,16 @@ Last, we defined the **selectorParser** bean, which determines what syntax we wi
 
 Start your server. You can now issue a browser request to your controller, passing in `selector` as a request parameter to determine what fields of the User object will be rendered in the response:
 
-    /user.json?selector=:(id,name)
+    /user.json?selector=id,name
 
 Check out the other supported formats:
 
-    /user.xml?selector=:(id,name)
-    /user.xhtml?selector=:(id,name)
+    /user.xml?selector=id,name
+    /user.xhtml?selector=id,name
 
 Notice that the User object has a property named **favoriteArtists**, which is a complex property type (set of Artist objects). If the Artist object has properties to render, you can name them in a nested selector. This request retrieves data for the user with ID#1, along with some information about his favorite artists:
 
-    /user/1.json?selector=:(id,name,favoriteArtists:(name,currentRecordLabel))
+    /user/1.json?selector=id,name,favoriteArtists(name,currentRecordLabel)
 
 ### 5. Using @Core Annotation
 
@@ -141,7 +139,7 @@ Now, the following request will render the id and name properties of the User re
 
 And this request will render the id and name fields of the User resource as well as the name and currentRecordLabel fields of all of the user's favorite artists. 
 
-    /user/1.json?selector=:(favoriteArtists:(name,currentRecordLabel))
+    /user/1.json?selector=favoriteArtists(name,currentRecordLabel)
 
 ### 6. Using @URITemplate Annotation
 
