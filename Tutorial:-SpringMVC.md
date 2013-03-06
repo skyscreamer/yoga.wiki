@@ -89,21 +89,18 @@ Next, register our supplied custom View with your Spring MVC configuration. This
 
 You can see that we have elected to support rendering your REST resources in JSON, XML, or XHTML response format. Of course, you can remove any formats that you don't wish to support from the viewResolver configuration.
 
-Finally, in your application context register the ResultTraverser, which will navigate your nested object graph to return results that match what is requested by the Selector:
+You can see that we referenced three beans in the above configuration: **jsonView**, **xmlView**, and **xhtmlView**. We define those beans in our application context:
 
-    <bean id="resultTraverser" class="org.skyscreamer.yoga.mapper.ResultTraverser">
-        <property name="enrichers">
-            <list>
-                <bean class="org.skyscreamer.yoga.mapper.enrich.HrefEnricher"/>
-                <bean class="org.skyscreamer.yoga.mapper.enrich.SelectorBuilderEnricher"/>
-                <bean class="org.skyscreamer.yoga.mapper.enrich.NavigationLinksEnricher"/>
-                <bean class="org.skyscreamer.yoga.mapper.enrich.ModelDefinitionBuilder"/>
-                <bean class="org.skyscreamer.yoga.mapper.enrich.MetadataLinkEnricher" p:metaDataService-ref="metaDataService"/>
-            </list>
-        </property>
-    </bean>
+    <bean name="jsonView" class="org.skyscreamer.yoga.view.JsonSelectorView"
+          p:selectorParser-ref="selectorParser" />
+    <bean name="xmlView" class="org.skyscreamer.yoga.view.XmlSelectorView"
+          p:selectorParser-ref="selectorParser" />
+    <bean name="xhtmlView" class="org.skyscreamer.yoga.view.XhtmlSelectorView"
+          p:selectorParser-ref="selectorParser" />
 
-The enrichers that are injected into the ResultTraverser implement Yoga's Enricher interface, and are used to customize the output format of the response. For example, you can control exactly how HREF or navigation links are displayed in the response.
+    <bean id="selectorParser" class="org.skyscreamer.yoga.selector.parser.GDataSelectorParser"/>
+
+Last, we defined the selectorParser bean, which determines what syntax we will use for our selectors. We chose the GData syntax, based on [Google's Data API specification](https://developers.google.com/gdata/).
 
 ### 4. Deploy and Run
 
