@@ -100,7 +100,7 @@ You can see that we referenced three beans in the above configuration: **jsonVie
 
     <bean id="selectorParser" class="org.skyscreamer.yoga.selector.parser.GDataSelectorParser"/>
 
-Last, we defined the selectorParser bean, which determines what syntax we will use for our selectors. We chose the GData syntax, based on [Google's Data API specification](https://developers.google.com/gdata/).
+Last, we defined the **selectorParser** bean, which determines what syntax we will use for our selectors. We chose the GData syntax, based on [Google's Data API specification](https://developers.google.com/gdata/).
 
 ### 4. Deploy and Run
 
