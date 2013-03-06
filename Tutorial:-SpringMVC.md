@@ -63,17 +63,11 @@ Make sure your SpringMVC controller supports RESTful URLs. In this example, we a
         }
     }
 
+_Note: If you are using Spring's @ResponseBody annotation to render JSON from your controller method, you'll need to remove it. We're going to replace it with Yoga's mechanism for rendering your view!_
+
 ### 3. Configuration
 
-Next, register our supplied custom ModelAndViewResolver with your Spring MVC configuration. This is easy if you are using annotation configuration for your SpringMVC controllers (Spring 3.0 required):
-
-    <bean name="handlerAdapter" class="org.springframework.web.servlet.mvc.annotation.AnnotationMethodHandlerAdapter">
-        <property name="customModelAndViewResolvers">
-            <list>
-                <bean class="org.skyscreamer.yoga.springmvc.view.YogaModelAndViewResolver" p:viewResolver-ref="viewResolver"/>
-            </list>
-        </property>
-    </bean>
+Next, register our supplied custom View with your Spring MVC configuration. This is easy if you are using annotation configuration for your SpringMVC controllers (Spring 3.0 required):
 
     <bean name="viewResolver" class="org.springframework.web.servlet.view.ContentNegotiatingViewResolver"
         p:order="1" p:ignoreAcceptHeader="true">
@@ -86,9 +80,9 @@ Next, register our supplied custom ModelAndViewResolver with your Spring MVC con
         </property>
         <property name="defaultViews">
             <list>
-                <bean class="org.skyscreamer.yoga.springmvc.view.JsonSelectorView"/>
-                <bean class="org.skyscreamer.yoga.springmvc.view.XmlSelectorView"/>
-                <bean class="org.skyscreamer.yoga.springmvc.view.XhtmlSelectorView"/>
+                <bean class="org.skyscreamer.yoga.springmvc.view.YogaSpringView" p:yogaView-ref="jsonView"/>
+                <bean class="org.skyscreamer.yoga.springmvc.view.YogaSpringView" p:yogaView-ref="xmlView"/>
+                <bean class="org.skyscreamer.yoga.springmvc.view.YogaSpringView" p:yogaView-ref="xhtmlView"/>
             </list>
         </property>
     </bean>
