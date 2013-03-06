@@ -21,7 +21,7 @@ We have a running [Yoga Demo](http://yoga.skyscreamer.org/user/1.yoga) if you wa
 We have two quick tutorials to show you how to get Yoga wired into a new or existing REST server:
 
 * The [[Quick-start]] will help you get the demo running on your own box
-* [[Tutorial: SpringMVC]] **Out of date - Needs updating**
+* [[Tutorial: SpringMVC]]
 * [[Tutorial: RestEasy]] **Out of date - Needs updating**
 
 ## Additional Documentation
