@@ -9,7 +9,7 @@ Yoga enables relational queries on existing REST implementations to accelerate q
 ***
 
 ### Video Demo
-This introductory video shows how to plug Yoga into an existing application.
+This introductory video shows how to plug Yoga into an existing Spring MVC application.
 [![ScreenShot](http://farm9.staticflickr.com/8234/8491231928_e971efe63c_z.jpg)](http://youtu.be/EaaoWTMfThE)
 
 ### Live Demo
