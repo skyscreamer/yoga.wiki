@@ -23,11 +23,11 @@ this is equivalent to:
 You can always disable non-aliased selectors by setting a field in your selector parser bean definition.  For example:
 
     <bean id="selectorParser" class="org.skyscreamer.yoga.selector.parser.GDataSelectorParser">
-        <property name="disableExplicitSelectors" value="true" />
+        <property name="disableExplicitSelectors" value="_true_" />
     </bean>
 
-We recommend a best practice of setting this disable field using a spring property, so you can enable different behaviors in development and production servers.  This allows developers to try different selectors in a sandbox, then add them to the alias properties file and roll it out to production without having to push a new build.
+We recommend a best practice of using [Spring 3.1 Environment Profiles](http://java.dzone.com/articles/spring-31-environment-profiles) to enable different behaviors in development and production servers.  This allows developers to try different selectors in a sandbox, then add them to the alias properties file and roll it out to production without having to push a new build.
 
-You can even go one step farther and hide these aliases behind more RESTful-looking URLs using a filter like URLRewrite so the same URL looks something like:
+You go one step farther and hide these aliases behind more RESTful-looking URLs using a filter like [URLRewrite](http://tuckey.org/urlrewrite/) so the same URL looks something like:
 
     GET /user/favoriteArtists/1.json
