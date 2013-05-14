@@ -20,7 +20,7 @@ this is equivalent to:
 
     GET /user/1.json?selector=id,name,favoriteArtists(id,name)
 
-You can always disable non-aliased selectors by setting the a field in your selector parser bean definition.  For example:
+You can always disable non-aliased selectors by setting a field in your selector parser bean definition.  For example:
 
     <bean id="selectorParser" class="org.skyscreamer.yoga.selector.parser.GDataSelectorParser">
         <property name="disableExplicitSelectors" value="true" />
