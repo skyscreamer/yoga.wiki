@@ -12,7 +12,7 @@ In the file you define the alias with a simple **$alias=selector** syntax.  By c
 
     $userFavoriteArtists=id,name,favoriteArtists(id,name)
 
-Now, users are able to invoke the alias, whose behavior is defined in our API docs:
+Now, users are able to invoke the alias:
 
     GET /user/1.json?selector=$userFavoriteArtists
 
