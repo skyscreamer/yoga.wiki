@@ -23,7 +23,7 @@ this is equivalent to:
 You can always disable non-aliased selectors by setting a field in your selector parser bean definition.  For example:
 
     <bean id="selectorParser" class="org.skyscreamer.yoga.selector.parser.GDataSelectorParser">
-        <property name="disableExplicitSelectors" value="_true_" />
+        <property name="disableExplicitSelectors" value="true" />
     </bean>
 
 We recommend a best practice of using [Spring 3.1 Environment Profiles](http://java.dzone.com/articles/spring-31-environment-profiles) to enable different behaviors in development and production servers.  This allows developers to try different selectors in a sandbox, then add them to the alias properties file and roll it out to production without having to push a new build.
