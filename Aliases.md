@@ -26,7 +26,7 @@ You can always disable non-aliased selectors by setting a field in your selector
         <property name="disableExplicitSelectors" value="true" />
     </bean>
 
-We recommend a best practice of using [Spring 3.1 Environment Profiles](http://java.dzone.com/articles/spring-31-environment-profiles) to enable different behaviors in development and production servers.  This allows developers to try different selectors in a sandbox, then add them to the alias properties file and roll it out to production without having to push a new build.
+We recommend a best practice of using [Spring 3.1 Environment Profiles](http://java.dzone.com/articles/spring-31-environment-profiles) to enable different behaviors in development and production.  In such a setup, developers to try different selectors in a sandbox.  When they have what they need, they can add them to the alias properties file and roll it out to production without having to push a new build or expose the raw selector.
 
 You go one step farther and hide these aliases behind more RESTful-looking URLs using a filter like [URLRewrite](http://tuckey.org/urlrewrite/) so the same URL looks something like:
 
