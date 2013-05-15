@@ -32,6 +32,6 @@ We recommend a best practice of using [Spring 3.1 Environment Profiles](http://j
 2. When they find the selector for what they need, they add it to the alias properties file.
 3. An admin deploys the new alias file to production, without having to create a new build or expose the raw selector.
 
-You go one step farther and hide these aliases behind more RESTful-looking URLs using a filter like [URLRewrite](http://tuckey.org/urlrewrite/) so the same URL looks something like:
+You can go one step farther and hide these aliases behind more RESTful-looking URLs using a filter like [URLRewrite](http://tuckey.org/urlrewrite/) so the same URL looks something like:
 
     GET /user/favoriteArtists/1.json
