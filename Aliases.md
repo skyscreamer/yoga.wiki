@@ -34,4 +34,4 @@ We recommend a best practice of using [Spring 3.1 Environment Profiles](http://j
 
 You can go one step farther and hide these aliases behind more RESTful-looking URLs using a filter like [URLRewrite](http://tuckey.org/urlrewrite/) so the same URL looks something like:
 
-    GET /user/favoriteArtists/1.json
+    GET /user/1/favoriteArtists.json
