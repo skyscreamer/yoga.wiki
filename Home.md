@@ -28,6 +28,7 @@ We have two quick tutorials to show you how to get Yoga wired into a new or exis
 * [[Configuring Resources with YogaEntityConfigurations]]
 * [[Using the Selector Builder GUI]]
 * [[Using Yoga with Hibernate]]
+* [[Aliases]]
 
 ## Download
 
