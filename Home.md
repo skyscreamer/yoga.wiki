@@ -25,10 +25,10 @@ We have two quick tutorials to show you how to get Yoga wired into a new or exis
 * [[Tutorial: RestEasy]] **Out of date - Needs updating**
 
 ## Additional Documentation
-* [[Configuring Resources with YogaEntityConfigurations]]
+* [[Aliases]]
 * [[Using the Selector Builder GUI]]
 * [[Using Yoga with Hibernate]]
-* [[Aliases]]
+* [[Configuring Resources with YogaEntityConfigurations]]
 
 ## Download
 
