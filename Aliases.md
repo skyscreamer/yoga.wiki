@@ -28,7 +28,7 @@ You can always disable non-aliased selectors by setting a field in your selector
 
 We recommend a best practice of using [Spring 3.1 Environment Profiles](http://java.dzone.com/articles/spring-31-environment-profiles) to enable different behaviors in development and production.  In such a setup, the workflow looks like this:
 
-1. Developers to try different selectors in a sandbox envirionment.
+1. Developers try different selectors in a sandbox envirionment.
 2. When they find the selector for what they need, they add it to the alias properties file.
 3. An admin can deploy the new alias file to production without having to create a new build or expose the raw selector.
 
