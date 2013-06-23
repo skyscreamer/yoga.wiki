@@ -1,7 +1,7 @@
 Here are some suggested practices for how to contribute to this project.
 
 ## A. Set Up
-Make sure you have an account on github: [[https://help.github.com/articles/set-up-git#platform-mac]] or [[https://help.github.com/articles/set-up-git#platform-windows]]
+Make sure you have an account on github: [[https://help.github.com/articles/set-up-git]]
 
 ## B. Create your own fork
 Go to the project home ([[http://github.com/skyscreamer/yoga]]) and click on the fork button to create your own fork.
