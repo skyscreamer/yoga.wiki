@@ -22,6 +22,7 @@ We have two quick tutorials to show you how to get Yoga wired into a new or exis
 
 * The [[Quick-start]] will help you get the demo running on your own box
 * [[Tutorial: SpringMVC]]
+* [[Tutorial: Configuring Jersey webapps without Spring]]
 * [[Tutorial: RestEasy]] **Out of date - Needs updating**
 
 ## Additional Documentation
