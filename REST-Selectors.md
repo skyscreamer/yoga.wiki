@@ -1,5 +1,3 @@
-# Yoga's REST Selectors
-
 Inspired by [LinkedIn’s JavaOne presentation on building flexible REST interfaces](http://blog.linkedin.com/2009/07/08/brandon-duncan-java-one-building-consistent-restful-apis-in-a-high-performance-environment/), Yoga is a framework for supporting REST-like URI requests with field selectors. 
 
 Yoga selectors allow you to:
