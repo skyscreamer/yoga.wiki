@@ -46,7 +46,7 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
 ## News
 **7/29/2013** Version 1.0.1 released.
 
-**6/27/2013** ["Adding Flexibility to your REST Implementation with Yoga"](http://www.infoq.com/articles/json-yoga) on InfoQ
+**6/27/2013** [Adding Flexibility to your REST Implementation with Yoga](http://www.infoq.com/articles/json-yoga) on InfoQ
 
 **6/23/2013** Official 1.0.0 released.
 
