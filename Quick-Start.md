@@ -1,5 +1,3 @@
-# Quick Start
-
 ### Download source code
 
     $ git clone git://github.com/skyscreamer/yoga.git yoga
@@ -32,14 +30,20 @@
     [INFO] Started Jetty Server
     [INFO] Starting scanner at interval of 10 seconds.
 
-### ... or Start the RESTEasy demo
+### ... or start the RESTEasy demo
 
     $ cd yoga-demos/yoga-demo-resteasy/
     $ mvn jetty:run
-    ...
-    2011-08-09 08:56:01.213::INFO:  Started SelectChannelConnector@0.0.0.0:8080
-    [INFO] Started Jetty Server
-    [INFO] Starting scanner at interval of 10 seconds.
+
+### ... or the Jersey/Spring demo
+
+    $ cd yoga-demos/yoga-demo-jersey-spring/
+    $ mvn jetty:run
+
+### ... or the Jersey/Guice demo
+
+    $ cd yoga-demos/yoga-demo-jersey-guice/
+    $ mvn jetty:run
 
 ### Try it out
 
