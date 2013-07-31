@@ -37,7 +37,7 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
 
     <dependency>
         <groupId>org.skyscreamer</groupId>
-        <artifactId>yoga</artifactId>
+        <artifactId>yoga-core</artifactId>
         <version>1.0.1</version>
     </dependency>
 
