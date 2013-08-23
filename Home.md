@@ -18,6 +18,7 @@ We have a running [Yoga Demo](http://yoga.skyscreamer.org/user/1.yoga) if you wa
 
 We have two quick tutorials to show you how to get Yoga wired into a new or existing REST server:
 
+* [InfoQ Article] (http://www.infoq.com/articles/json-yoga)
 * The [[Quick-start]] will help you get the demo running on your own box
 * [[Tutorial: SpringMVC]]
 * [[Tutorial: Configuring Jersey environments without Spring]]
