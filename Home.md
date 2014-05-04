@@ -32,17 +32,21 @@ We have two quick tutorials to show you how to get Yoga wired into a new or exis
 
 ## Download
 
-Our latest version is **1.0.1**.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
+Our latest version is **1.0.5**.  [Review build status here.](https://skyscreamer.ci.cloudbees.com/)
 
 You can download artifacts manually from [Maven Central](http://search.maven.org/#browse%7C-1433052131), but it'll be easier to have your pom.xml do it for you:
 
     <dependency>
         <groupId>org.skyscreamer</groupId>
         <artifactId>yoga-core</artifactId>
-        <version>1.0.1</version>
+        <version>1.0.5</version>
     </dependency>
 
 ## News
+**5/4/2014** Version 1.0.5 released.
+
+**10/24/2013** Version 1.0.4 released.
+
 **7/29/2013** Version 1.0.1 released.
 
 **6/27/2013** [Adding Flexibility to your REST Implementation with Yoga](http://www.infoq.com/articles/json-yoga) on InfoQ
