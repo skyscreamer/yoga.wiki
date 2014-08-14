@@ -43,6 +43,8 @@ You can download artifacts manually from [Maven Central](http://search.maven.org
     </dependency>
 
 ## News
+**8/13/2014** Version 1.0.6 released.  Now supports Jackson 2.
+
 **5/4/2014** Version 1.0.5 released.
 
 **10/24/2013** Version 1.0.4 released.
